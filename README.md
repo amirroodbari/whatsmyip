@@ -12,6 +12,3 @@ wget -qO- [https://raw.githubusercontent.com/amirroodbari/luci-app-passwall2-hol
 
 
 
-
-سلام
-این یک پروژه برای نشان دادن لوکیشن و ای پی سرور در OpenWrt است
