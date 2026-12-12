@@ -1,0 +1,13 @@
+{
+"luci-passwall2-ip": {
+"description": "Allow LuCI Overview to run pw2-info and read world-map.svg",
+"read": {
+"cgi-io": [ "exec" ],
+"file": {
+"/usr/bin/pw2-info": [ "exec" ],
+"/bin/sh": [ "exec" ],
+"/www/luci-static/resources/world-map.svg": [ "read" ]
+}
+}
+}
+}
