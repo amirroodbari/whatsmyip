@@ -7,4 +7,4 @@ OpenWrt LuCI (`Status -> Overview`) widget for **PassWall 2** that displays acti
 Run this command in your router SSH terminal:
 
 ```sh
-wget -qO- [https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/luci-app-passwall2-holomap/main/install.sh](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/luci-app-passwall2-holomap/main/install.sh) | sh
+wget -qO- [https://raw.githubusercontent.com/amirroodbari/luci-app-passwall2-holomap/main/install.sh](https://raw.githubusercontent.com/amirroodbari/luci-app-passwall2-holomap/main/install.sh) | sh
